@@ -1,0 +1,29 @@
+[
+  {
+    "id": "tech_adult",
+    "description": "Age is at least 25 and interests include tech.",
+    "rules": [
+      {
+        "feature": "age",
+        "op": "gte",
+        "value": 25
+      },
+      {
+        "feature": "interests",
+        "op": "contains",
+        "value": "tech"
+      }
+    ]
+  },
+  {
+    "id": "active_user",
+    "description": "User is active.",
+    "rules": [
+      {
+        "feature": "active",
+        "op": "eq",
+        "value": true
+      }
+    ]
+  }
+]

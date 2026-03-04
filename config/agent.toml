@@ -1,0 +1,5 @@
+[llm]
+provider = "http"
+endpoint = "http://127.0.0.1:11434/v1/chat/completions"
+model = "Qwen3.5-4B-Q4_K_M.gguf"
+inference_mode = "auto"

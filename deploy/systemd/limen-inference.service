@@ -1,0 +1,16 @@
+[Unit]
+Description=Limen Inference Server (llama-server)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/limen
+Environment=LIMEN_INFERENCE_WAIT_CHILD=1
+Environment=LIMEN_INFERENCE_CTX_SIZE=1024
+ExecStart=/opt/limen/scripts/start-inference.sh
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

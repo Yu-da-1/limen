@@ -1,0 +1,15 @@
+[Unit]
+Description=Limen Gateway API
+After=network-online.target limen-inference.service
+Wants=network-online.target
+Requires=limen-inference.service
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/limen
+ExecStart=/opt/limen/bin/gateway
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
